@@ -1,0 +1,18 @@
+﻿@rendermode InteractiveServer
+
+<h1>💡 My Smart Board</h1>
+<p>Live interaction without page reload - Blazor Server</p>
+
+<h2>Counter: @count</h2>
+<button class="btn btn-primary" @onclick="Increment">+1</button>
+<button class="btn btn-secondary" @onclick="Decrement">-1</button>
+<button class="btn btn-success" @onclick="AddFive">+5</button>
+<button class="btn btn-danger" @onclick="Reset">Reset</button>
+
+@code {
+int count = 0;
+void Increment() => count++;
+void Decrement() => count--;
+void AddFive() => count += 5;
+void Reset() => count = 0;
+}
