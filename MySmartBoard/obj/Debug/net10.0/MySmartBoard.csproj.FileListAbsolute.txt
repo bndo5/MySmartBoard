@@ -24,7 +24,6 @@
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/scopedcss/Components/Layout/ReconnectModal.razor.rz.scp.css
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/scopedcss/bundle/MySmartBoard.styles.css
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/scopedcss/projectbundle/MySmartBoard.bundle.scp.css
-/workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/compressed/un3eyfa5sg-{0}-khy4lop6wu-khy4lop6wu.gz
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/compressed/3r40f3r9ms-{0}-bqjiyaj88i-bqjiyaj88i.gz
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/compressed/1k8q9zedpk-{0}-c2jlpeoesf-c2jlpeoesf.gz
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/compressed/zbuew0juby-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -84,3 +83,4 @@
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/MySmartBoard.pdb
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/MySmartBoard.genruntimeconfig.cache
 /workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/ref/MySmartBoard.dll
+/workspaces/MySmartBoard/MySmartBoard/obj/Debug/net10.0/compressed/un3eyfa5sg-{0}-n6ei933x7p-n6ei933x7p.gz

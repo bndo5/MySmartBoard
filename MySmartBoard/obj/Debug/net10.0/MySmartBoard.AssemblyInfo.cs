@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MySmartBoard")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0002dbbfbfa2432ac186d0e809506871f021b0d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c4d973779b9e5998442a28350557394204bef9a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("MySmartBoard")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MySmartBoard")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
